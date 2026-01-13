@@ -15,14 +15,6 @@ Librería en C++ para manejar tensores de hasta 3 dimensiones con operaciones ma
 └── main.cpp       # Pruebas y aplicación
 ```
 
-## Compilación
-
-**Windows/Linux/macOS:**
-```bash
-g++ -std=c++11 -o tensor_app main.cpp Tensor.cpp
-./tensor_app
-```
-
 ## Funcionalidades Implementadas
 
 - **Creación de tensores:** `zeros()`, `ones()`, `random()`, `arange()`
